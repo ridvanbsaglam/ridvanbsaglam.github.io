@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Wasteland Run</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #14161D;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: system-ui, -apple-system, sans-serif;
+      color: #F5EDD8;
+    }
+    .stage {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    #rive-canvas {
+      width: 100%;
+      height: 100%;
+      max-width: 100vw;
+      max-height: 100vh;
+      aspect-ratio: 16 / 9;
+      display: block;
+      outline: none;
+      touch-action: none;
+    }
+    #status {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #14161D;
+      color: #F5EDD8;
+      font-size: 16px;
+      letter-spacing: 0.04em;
+      z-index: 10;
+    }
+    #status.hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <canvas id="rive-canvas" width="1280" height="720" tabindex="0"></canvas>
+  </div>
+  <div id="status">Loading Wasteland Run…</div>
+
+  <script src="https://unpkg.com/@rive-app/webgl2@2.61.0/rive.js"></script>
+  <script>
+    const canvas = document.getElementById("rive-canvas");
+    const statusEl = document.getElementById("status");
+
+    function setError(msg) {
+      statusEl.classList.remove("hidden");
+      statusEl.textContent = msg;
+      console.error("[WastelandRun]", msg);
+    }
+
+    if (typeof rive === "undefined" || !rive.Rive) {
+      setError("Failed to load WebGL2 runtime.");
+    } else {
+      const r = new rive.Rive({
+        src: "./wasteland_run.riv",
+        canvas,
+        stateMachines: "State Machine 1",
+        autoplay: true,
+        autoBind: false,
+        enableGPUCanvas: true,
+        useOffscreenRenderer: false,
+        layout: new rive.Layout({
+          fit: rive.Fit.Contain,
+          alignment: rive.Alignment.Center,
+        }),
+        onLoad: () => {
+          r.resizeDrawingSurfaceToCanvas();
+          statusEl.classList.add("hidden");
+          canvas.focus();
+        },
+        onLoadError: (err) => {
+          setError("Could not start game: " + String(err || "load error"));
+        },
+      });
+
+      const resize = () => r.resizeDrawingSurfaceToCanvas();
+      window.addEventListener("resize", resize);
+      canvas.addEventListener("pointerdown", () => canvas.focus());
+    }
+  </script>
+</body>
+</html>
