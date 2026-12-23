@@ -1,0 +1,28 @@
+[gd_resource type="SpriteFrames" load_steps=2 format=3]
+
+[ext_resource type="Texture2D" path="kucuk_golge_cheer_sheet.png" id="1_tex"]
+
+[resource]
+animations = [{
+  "frames": [
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_000.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_001.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_002.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_003.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_004.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_005.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_006.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_007.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_008.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_009.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_010.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_011.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_012.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_013.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_014.png") },
+    { "duration": 1.0, "texture": SubResource("AtlasTexture_frame_015.png") },
+  ],
+  "loop": true,
+  "name": &"default",
+  "speed": 8.0
+}]

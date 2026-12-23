@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sprite Sheet Interactive Preview</title>
+<style>
+  body {
+    background: #12141a;
+    color: #e2e8f0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    margin: 0;
+  }
+  h2 { margin-bottom: 8px; color: #38bdf8; }
+  .subtitle { color: #94a3b8; font-size: 14px; margin-bottom: 24px; }
+  .stage-card {
+    background: #1e222d;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .canvas-wrapper {
+    background: repeating-conic-gradient(#262a36 0% 25%, #1b1e27 0% 50%) 50% / 24px 24px;
+    border: 2px solid #38bdf8;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: inset 0 0 15px rgba(0,0,0,0.6);
+  }
+  canvas { display: block; }
+  .controls {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  button {
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.15s ease;
+  }
+  button:hover { background: #1d4ed8; }
+  button.secondary { background: #334155; }
+  button.secondary:hover { background: #475569; }
+  .slider-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #0f172a;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    font-size: 13px;
+  }
+  .info {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #64748b;
+    text-align: center;
+  }
+  .atlas-view {
+    margin-top: 40px;
+    max-width: 900px;
+    text-align: center;
+  }
+  .atlas-view img {
+    max-width: 100%;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    background: repeating-conic-gradient(#262a36 0% 25%, #1b1e27 0% 50%) 50% / 16px 16px;
+  }
+</style>
+</head>
+<body>
+
+  <h2>🎮 Sprite Sheet Player</h2>
+  <div class="subtitle">Zero-Jitter Playback & Inspection</div>
+
+  <div class="stage-card">
+    <div class="canvas-wrapper">
+      <canvas id="stage" width="256" height="256"></canvas>
+    </div>
+
+    <div class="controls">
+      <button id="btnPlayPause">Pause</button>
+      <button id="btnPrev" class="secondary">◀ Frame</button>
+      <button id="btnNext" class="secondary">Frame ▶</button>
+      
+      <div class="slider-group">
+        <label for="fpsSlider">FPS: <strong id="fpsVal">8</strong></label>
+        <input type="range" id="fpsSlider" min="1" max="60" value="8">
+      </div>
+
+      <div class="slider-group">
+        <label for="scaleSlider">Zoom: <strong id="scaleVal">2x</strong></label>
+        <input type="range" id="scaleSlider" min="1" max="4" value="2" step="0.5">
+      </div>
+
+      <div class="slider-group">
+        <label><input type="checkbox" id="chkCrosshair" checked> Show Anchor</label>
+      </div>
+    </div>
+
+    <div class="info">
+      Total Frames: <span id="frameCount">16</span> | Current Frame: <span id="currFrame">0</span>
+    </div>
+  </div>
+
+  <div class="atlas-view">
+    <h3 style="color: #94a3b8; font-size: 15px;">Full Atlas Sheet (kucuk_golge_encourage_sheet.png)</h3>
+    <img src="kucuk_golge_encourage_sheet.png" alt="Sprite Sheet">
+  </div>
+
+<script>
+  const frames = [{"x": 0, "y": 0, "w": 256, "h": 256}, {"x": 256, "y": 0, "w": 256, "h": 256}, {"x": 512, "y": 0, "w": 256, "h": 256}, {"x": 768, "y": 0, "w": 256, "h": 256}, {"x": 0, "y": 256, "w": 256, "h": 256}, {"x": 256, "y": 256, "w": 256, "h": 256}, {"x": 512, "y": 256, "w": 256, "h": 256}, {"x": 768, "y": 256, "w": 256, "h": 256}, {"x": 0, "y": 512, "w": 256, "h": 256}, {"x": 256, "y": 512, "w": 256, "h": 256}, {"x": 512, "y": 512, "w": 256, "h": 256}, {"x": 768, "y": 512, "w": 256, "h": 256}, {"x": 0, "y": 768, "w": 256, "h": 256}, {"x": 256, "y": 768, "w": 256, "h": 256}, {"x": 512, "y": 768, "w": 256, "h": 256}, {"x": 768, "y": 768, "w": 256, "h": 256}];
+  const sheetImg = new Image();
+  sheetImg.src = "kucuk_golge_encourage_sheet.png";
+
+  const canvas = document.getElementById('stage');
+  const ctx = canvas.getContext('2d');
+  const btnPlayPause = document.getElementById('btnPlayPause');
+  const btnPrev = document.getElementById('btnPrev');
+  const btnNext = document.getElementById('btnNext');
+  const fpsSlider = document.getElementById('fpsSlider');
+  const fpsVal = document.getElementById('fpsVal');
+  const scaleSlider = document.getElementById('scaleSlider');
+  const scaleVal = document.getElementById('scaleVal');
+  const chkCrosshair = document.getElementById('chkCrosshair');
+  const currFrameSpan = document.getElementById('currFrame');
+
+  let currentFrame = 0;
+  let isPlaying = true;
+  let targetFPS = 8;
+  let lastTime = performance.now();
+  let frameTimer = 0;
+
+  sheetImg.onload = () => {
+    updateCanvasScale(2);
+    requestAnimationFrame(renderLoop);
+  };
+
+  function updateCanvasScale(scale) {
+    canvas.style.width = (256 * scale) + 'px';
+    canvas.style.height = (256 * scale) + 'px';
+  }
+
+  function drawCurrentFrame() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    const f = frames[currentFrame];
+    ctx.drawImage(sheetImg, f.x, f.y, f.w, f.h, 0, 0, canvas.width, canvas.height);
+
+    if (chkCrosshair.checked) {
+      ctx.strokeStyle = '#38bdf8';
+      ctx.lineWidth = 1;
+      // Anchor crosshair at bottom center
+      const ax = canvas.width / 2;
+      const ay = canvas.height * 0.9;
+      ctx.beginPath();
+      ctx.moveTo(ax - 10, ay); ctx.lineTo(ax + 10, ay);
+      ctx.moveTo(ax, ay - 10); ctx.lineTo(ax, ay + 10);
+      ctx.stroke();
+    }
+    currFrameSpan.innerText = currentFrame;
+  }
+
+  function renderLoop(time) {
+    const delta = (time - lastTime) / 1000;
+    lastTime = time;
+
+    if (isPlaying) {
+      frameTimer += delta;
+      const frameInterval = 1 / targetFPS;
+      if (frameTimer >= frameInterval) {
+        currentFrame = (currentFrame + 1) % frames.length;
+        frameTimer %= frameInterval;
+        drawCurrentFrame();
+      }
+    }
+    requestAnimationFrame(renderLoop);
+  }
+
+  btnPlayPause.onclick = () => {
+    isPlaying = !isPlaying;
+    btnPlayPause.innerText = isPlaying ? "Pause" : "Play";
+  };
+
+  btnNext.onclick = () => {
+    isPlaying = false;
+    btnPlayPause.innerText = "Play";
+    currentFrame = (currentFrame + 1) % frames.length;
+    drawCurrentFrame();
+  };
+
+  btnPrev.onclick = () => {
+    isPlaying = false;
+    btnPlayPause.innerText = "Play";
+    currentFrame = (currentFrame - 1 + frames.length) % frames.length;
+    drawCurrentFrame();
+  };
+
+  fpsSlider.oninput = (e) => {
+    targetFPS = parseInt(e.target.value);
+    fpsVal.innerText = targetFPS;
+  };
+
+  scaleSlider.oninput = (e) => {
+    const s = parseFloat(e.target.value);
+    scaleVal.innerText = s + 'x';
+    updateCanvasScale(s);
+  };
+
+  chkCrosshair.onchange = () => {
+    drawCurrentFrame();
+  };
+</script>
+</body>
+</html>

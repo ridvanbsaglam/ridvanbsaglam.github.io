@@ -1,0 +1,3719 @@
+{
+  "version": "1.0.0",
+  "clips": {
+    "sys_hosgeldin": {
+      "file": "sys_hosgeldin.mp3",
+      "text": "Merhaba, ben Küçük Gölge! Işık kalemimle harfleri birlikte çizelim mi?",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_profil_sec": {
+      "file": "sys_profil_sec.mp3",
+      "text": "Hangisi sensin? Resmine dokun.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_harita_ipucu": {
+      "file": "sys_harita_ipucu.mp3",
+      "text": "Parlayan taşa dokun. Yeni bir ses seni bekliyor.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_harita_kilit": {
+      "file": "sys_harita_kilit.mp3",
+      "text": "Bu taş henüz uyuyor. Önce parlayan taşı tamamlayalım.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_grup_tamam_g1": {
+      "file": "sys_grup_tamam_g1.mp3",
+      "text": "Birinci ses grubunu bitirdin! Yeni bir dünya açıldı.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_grup_tamam_g2": {
+      "file": "sys_grup_tamam_g2.mp3",
+      "text": "İkinci ses grubu da tamam! Gökyüzü yolu seni bekliyor.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_grup_tamam_g3": {
+      "file": "sys_grup_tamam_g3.mp3",
+      "text": "Üçüncü grup bitti! Artık birçok kelime okuyabiliyorsun.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_grup_tamam_g4": {
+      "file": "sys_grup_tamam_g4.mp3",
+      "text": "Dördüncü grup da tamam! Son dünyaya az kaldı.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_grup_tamam_g5": {
+      "file": "sys_grup_tamam_g5.mp3",
+      "text": "Bütün ses gruplarını bitirdin! Sen gerçek bir okursun.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_bekleme_1": {
+      "file": "sys_bekleme_1.mp3",
+      "text": "Buradayım. Yeşil noktaya dokunarak başlayabilirsin.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_bekleme_2": {
+      "file": "sys_bekleme_2.mp3",
+      "text": "Hadi birlikte deneyelim. Işığı takip et.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_bekleme_3": {
+      "file": "sys_bekleme_3.mp3",
+      "text": "Yardım ister misin? Hoparlöre dokun, tekrar anlatayım.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_ovgu_1": {
+      "file": "sys_ovgu_1.mp3",
+      "text": "Harika!",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_ovgu_2": {
+      "file": "sys_ovgu_2.mp3",
+      "text": "Süper!",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_ovgu_3": {
+      "file": "sys_ovgu_3.mp3",
+      "text": "Çok güzel!",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_ovgu_4": {
+      "file": "sys_ovgu_4.mp3",
+      "text": "Tam böyle!",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_ovgu_5": {
+      "file": "sys_ovgu_5.mp3",
+      "text": "Bravo sana!",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_ovgu_6": {
+      "file": "sys_ovgu_6.mp3",
+      "text": "İşte bu!",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_ovgu_7": {
+      "file": "sys_ovgu_7.mp3",
+      "text": "Ne güzel çizdin!",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_ovgu_8": {
+      "file": "sys_ovgu_8.mp3",
+      "text": "Aferin!",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_ovgu_9": {
+      "file": "sys_ovgu_9.mp3",
+      "text": "Muhteşem!",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_ovgu_10": {
+      "file": "sys_ovgu_10.mp3",
+      "text": "Kendinle gurur duy!",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_cesaret_1": {
+      "file": "sys_cesaret_1.mp3",
+      "text": "Neredeyse oldu. Bir daha deneyelim.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_cesaret_2": {
+      "file": "sys_cesaret_2.mp3",
+      "text": "Sorun değil, birlikte yapalım.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_cesaret_3": {
+      "file": "sys_cesaret_3.mp3",
+      "text": "Yavaş yavaş, acele yok.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_cesaret_4": {
+      "file": "sys_cesaret_4.mp3",
+      "text": "Hata yapmak öğrenmenin parçası.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_cesaret_5": {
+      "file": "sys_cesaret_5.mp3",
+      "text": "Bir kez daha! Sen yaparsın.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_cesaret_6": {
+      "file": "sys_cesaret_6.mp3",
+      "text": "Işığı izle, sonra tekrar dene.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_hata_kisa_1": {
+      "file": "sys_hata_kisa_1.mp3",
+      "text": "Çizgin biraz kısa kaldı. Biraz daha uzat.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_hata_kisa_2": {
+      "file": "sys_hata_kisa_2.mp3",
+      "text": "Biraz daha devam et.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_hata_baslangic_1": {
+      "file": "sys_hata_baslangic_1.mp3",
+      "text": "Yeşil noktadan başlayalım.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_hata_baslangic_2": {
+      "file": "sys_hata_baslangic_2.mp3",
+      "text": "Başlangıç yeşil noktada. Oraya dokun.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_hata_yon_1": {
+      "file": "sys_hata_yon_1.mp3",
+      "text": "Ters yöne gittin. Oku takip et.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_hata_yon_2": {
+      "file": "sys_hata_yon_2.mp3",
+      "text": "Işık öbür yöne gidiyor. Bir daha deneyelim.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_hata_yol_1": {
+      "file": "sys_hata_yol_1.mp3",
+      "text": "Yoldan biraz çıktın. Işığın üstünde kal.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_hata_yol_2": {
+      "file": "sys_hata_yol_2.mp3",
+      "text": "Işıklı yolun içinde kalmaya çalış.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_hata_bitis_1": {
+      "file": "sys_hata_bitis_1.mp3",
+      "text": "Neredeyse! Kırmızı noktaya kadar git.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_hata_bitis_2": {
+      "file": "sys_hata_bitis_2.mp3",
+      "text": "Sona biraz kaldı. Kırmızı noktada bitir.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_oku_dogru": {
+      "file": "sys_oku_dogru.mp3",
+      "text": "Doğru okudun!",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_oku_tekrar": {
+      "file": "sys_oku_tekrar.mp3",
+      "text": "Dinle ve bir daha söyle.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_album_yeni": {
+      "file": "sys_album_yeni.mp3",
+      "text": "Yeni bir çıkartma kazandın! Albümüne ekledim.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_album_ac": {
+      "file": "sys_album_ac.mp3",
+      "text": "Albümün burada. Kazandığın çıkartmalara bak.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_tekrar_parlayan": {
+      "file": "sys_tekrar_parlayan.mp3",
+      "text": "Bu ses seni özledi. Hadi tekrar edelim.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_devam": {
+      "file": "sys_devam.mp3",
+      "text": "Devam etmek için yeşil düğmeye dokun.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_mola_oner": {
+      "file": "sys_mola_oner.mp3",
+      "text": "Çok çalıştın! Biraz dinlenelim mi?",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_oturum_sonu": {
+      "file": "sys_oturum_sonu.mp3",
+      "text": "Bugünlük bu kadar. Yarın yine görüşelim!",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "sys_ebeveyn_kapi": {
+      "file": "sys_ebeveyn_kapi.mp3",
+      "text": "Bu bölüm büyükler için. Bir büyüğünü çağır.",
+      "recorded": true,
+      "category": "sistem"
+    },
+    "ses_a": {
+      "file": "ses_a.mp3",
+      "text": "/a/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_arih": {
+      "file": "kel_arih.mp3",
+      "text": "arı",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_a_tani": {
+      "file": "ltr_a_tani.mp3",
+      "text": "Arı kelimesini dinle. İlk sesi /a/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_a_izle": {
+      "file": "ltr_a_izle.mp3",
+      "text": "Işık kalemimi izle. Nereden başladığıma bak.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_a_yaz_kucuk": {
+      "file": "ltr_a_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük a harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_a_yaz_buyuk": {
+      "file": "ltr_a_yaz_buyuk.mp3",
+      "text": "Şimdi büyük A harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_a_oyna": {
+      "file": "ltr_a_oyna.mp3",
+      "text": "A harfin köprü oldu! Küçük Gölge arıya koşuyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_a_oku": {
+      "file": "ltr_a_oku.mp3",
+      "text": "Şimdi kulaklarını aç. İçinde /a/ sesi olan resme dokun.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_a_odul": {
+      "file": "ltr_a_odul.mp3",
+      "text": "Vızz, arı uyandı! Çok güzel yazdın.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_a": {
+      "file": "hedef_a.mp3",
+      "text": "Şimdi /a/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "ses_n": {
+      "file": "ses_n.mp3",
+      "text": "/n/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_nar": {
+      "file": "kel_nar.mp3",
+      "text": "nar",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_n_tani": {
+      "file": "ltr_n_tani.mp3",
+      "text": "Nar kelimesini dinle. İlk sesi /n/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_n_izle": {
+      "file": "ltr_n_izle.mp3",
+      "text": "Önce beni izle. Işık nereye gidiyor?",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_n_yaz_kucuk": {
+      "file": "ltr_n_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük n harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_n_yaz_buyuk": {
+      "file": "ltr_n_yaz_buyuk.mp3",
+      "text": "Şimdi büyük N harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_n_oyna": {
+      "file": "ltr_n_oyna.mp3",
+      "text": "Borular birleşti! Nar suyu bardağa akıyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_n_oku": {
+      "file": "ltr_n_oku.mp3",
+      "text": "Hadi birlikte okuyalım. Önce dinle, sonra tekrar et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_n_odul": {
+      "file": "ltr_n_odul.mp3",
+      "text": "Bardak doldu. Afiyet olsun!",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_n": {
+      "file": "hedef_n.mp3",
+      "text": "Şimdi /n/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_an": {
+      "file": "hec_an.mp3",
+      "text": "an",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_na": {
+      "file": "hec_na.mp3",
+      "text": "na",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_ana": {
+      "file": "kel_ana.mp3",
+      "text": "ana",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ses_e": {
+      "file": "ses_e.mp3",
+      "text": "/e/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_elma": {
+      "file": "kel_elma.mp3",
+      "text": "elma",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_e_tani": {
+      "file": "ltr_e_tani.mp3",
+      "text": "Elma kelimesini dinle. İlk sesi /e/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_e_izle": {
+      "file": "ltr_e_izle.mp3",
+      "text": "Gözlerin ışıkta olsun. Şimdi çiziyorum.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_e_yaz_kucuk": {
+      "file": "ltr_e_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük e harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_e_yaz_buyuk": {
+      "file": "ltr_e_yaz_buyuk.mp3",
+      "text": "Şimdi büyük E harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_e_oyna": {
+      "file": "ltr_e_oyna.mp3",
+      "text": "E harfin raf oldu! Elmaları birlikte toplayalım.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_e_oku": {
+      "file": "ltr_e_oku.mp3",
+      "text": "Kartlara dokun. Her birini sesli oku.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_e_odul": {
+      "file": "ltr_e_odul.mp3",
+      "text": "Sepet doldu! Üç elmayı da topladın.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_e": {
+      "file": "hedef_e.mp3",
+      "text": "Şimdi /e/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_en": {
+      "file": "hec_en.mp3",
+      "text": "en",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ne": {
+      "file": "hec_ne.mp3",
+      "text": "ne",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_anne": {
+      "file": "kel_anne.mp3",
+      "text": "anne",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_nane": {
+      "file": "kel_nane.mp3",
+      "text": "nane",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_ne": {
+      "file": "kel_ne.mp3",
+      "text": "ne",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_en": {
+      "file": "kel_en.mp3",
+      "text": "en",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_e": {
+      "file": "cum_e.mp3",
+      "text": "Anne, nane!",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_t": {
+      "file": "ses_t.mp3",
+      "text": "/t/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_tren": {
+      "file": "kel_tren.mp3",
+      "text": "tren",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_t_tani": {
+      "file": "ltr_t_tani.mp3",
+      "text": "Tren kelimesini dinle. İlk sesi /t/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_t_izle": {
+      "file": "ltr_t_izle.mp3",
+      "text": "Işık kalemimi izle. Nereden başladığıma bak.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_t_yaz_kucuk": {
+      "file": "ltr_t_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük t harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_t_yaz_buyuk": {
+      "file": "ltr_t_yaz_buyuk.mp3",
+      "text": "Şimdi büyük T harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_t_oyna": {
+      "file": "ltr_t_oyna.mp3",
+      "text": "Çuf çuf! Tren senin köpründen geçiyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_t_oku": {
+      "file": "ltr_t_oku.mp3",
+      "text": "Şimdi okuma zamanı. Karta dokun, dinle, sonra sen söyle.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_t_odul": {
+      "file": "ltr_t_odul.mp3",
+      "text": "Tren istasyona vardı. Harika köprü!",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_t": {
+      "file": "hedef_t.mp3",
+      "text": "Şimdi /t/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_at": {
+      "file": "hec_at.mp3",
+      "text": "at",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_et": {
+      "file": "hec_et.mp3",
+      "text": "et",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ta": {
+      "file": "hec_ta.mp3",
+      "text": "ta",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_te": {
+      "file": "hec_te.mp3",
+      "text": "te",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_at": {
+      "file": "kel_at.mp3",
+      "text": "at",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_et": {
+      "file": "kel_et.mp3",
+      "text": "et",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_tat": {
+      "file": "kel_tat.mp3",
+      "text": "tat",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_tane": {
+      "file": "kel_tane.mp3",
+      "text": "tane",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_t": {
+      "file": "cum_t.mp3",
+      "text": "Anne, at!",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_i": {
+      "file": "ses_i.mp3",
+      "text": "/i/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_inci": {
+      "file": "kel_inci.mp3",
+      "text": "inci",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_i_tani": {
+      "file": "ltr_i_tani.mp3",
+      "text": "İnci kelimesini dinle. İlk sesi /i/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_i_izle": {
+      "file": "ltr_i_izle.mp3",
+      "text": "Önce beni izle. Işık nereye gidiyor?",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_i_yaz_kucuk": {
+      "file": "ltr_i_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük i harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_i_yaz_buyuk": {
+      "file": "ltr_i_yaz_buyuk.mp3",
+      "text": "Şimdi büyük İ harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_i_oyna": {
+      "file": "ltr_i_oyna.mp3",
+      "text": "İnci parladı! Midye kabuğuna yavaşça iniyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_i_oku": {
+      "file": "ltr_i_oku.mp3",
+      "text": "Hadi birlikte okuyalım. Önce dinle, sonra tekrar et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_i_odul": {
+      "file": "ltr_i_odul.mp3",
+      "text": "Pırıl pırıl! İncinin noktasını unutmadın.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_i": {
+      "file": "hedef_i.mp3",
+      "text": "Şimdi /i/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_in": {
+      "file": "hec_in.mp3",
+      "text": "in",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ni": {
+      "file": "hec_ni.mp3",
+      "text": "ni",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_it": {
+      "file": "hec_it.mp3",
+      "text": "it",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ti": {
+      "file": "hec_ti.mp3",
+      "text": "ti",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_nine": {
+      "file": "kel_nine.mp3",
+      "text": "nine",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_ninni": {
+      "file": "kel_ninni.mp3",
+      "text": "ninni",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_ten": {
+      "file": "kel_ten.mp3",
+      "text": "ten",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_inat": {
+      "file": "kel_inat.mp3",
+      "text": "inat",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_i": {
+      "file": "cum_i.mp3",
+      "text": "Nine, ninni!",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_l": {
+      "file": "ses_l.mp3",
+      "text": "/l/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_limon": {
+      "file": "kel_limon.mp3",
+      "text": "limon",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_l_tani": {
+      "file": "ltr_l_tani.mp3",
+      "text": "Limon kelimesini dinle. İlk sesi /l/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_l_izle": {
+      "file": "ltr_l_izle.mp3",
+      "text": "Gözlerin ışıkta olsun. Şimdi çiziyorum.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_l_yaz_kucuk": {
+      "file": "ltr_l_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük l harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_l_yaz_buyuk": {
+      "file": "ltr_l_yaz_buyuk.mp3",
+      "text": "Şimdi büyük L harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_l_oyna": {
+      "file": "ltr_l_oyna.mp3",
+      "text": "Limon rampadan kaydı. Limonata hazır!",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_l_oku": {
+      "file": "ltr_l_oku.mp3",
+      "text": "Kartlara dokun. Her birini sesli oku.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_l_odul": {
+      "file": "ltr_l_odul.mp3",
+      "text": "Oh, ne ferah! Rampan harikaydı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_l": {
+      "file": "hedef_l.mp3",
+      "text": "Şimdi /l/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_al": {
+      "file": "hec_al.mp3",
+      "text": "al",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_el": {
+      "file": "hec_el.mp3",
+      "text": "el",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_la": {
+      "file": "hec_la.mp3",
+      "text": "la",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_le": {
+      "file": "hec_le.mp3",
+      "text": "le",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_lale": {
+      "file": "kel_lale.mp3",
+      "text": "lale",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_ela": {
+      "file": "kel_ela.mp3",
+      "text": "ela",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_elli": {
+      "file": "kel_elli.mp3",
+      "text": "elli",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_tel": {
+      "file": "kel_tel.mp3",
+      "text": "tel",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_l": {
+      "file": "cum_l.mp3",
+      "text": "Ela, lale al.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_o": {
+      "file": "ses_o.mp3",
+      "text": "/o/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_otobues": {
+      "file": "kel_otobues.mp3",
+      "text": "otobüs",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_o_tani": {
+      "file": "ltr_o_tani.mp3",
+      "text": "Otobüs kelimesini dinle. İlk sesi /o/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_o_izle": {
+      "file": "ltr_o_izle.mp3",
+      "text": "Işık kalemimi izle. Nereden başladığıma bak.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_o_yaz_kucuk": {
+      "file": "ltr_o_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük o harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_o_yaz_buyuk": {
+      "file": "ltr_o_yaz_buyuk.mp3",
+      "text": "Şimdi büyük O harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_o_oyna": {
+      "file": "ltr_o_oyna.mp3",
+      "text": "O harfin tekerlek oldu! Otobüs yola çıktı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_o_oku": {
+      "file": "ltr_o_oku.mp3",
+      "text": "Şimdi okuma zamanı. Karta dokun, dinle, sonra sen söyle.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_o_odul": {
+      "file": "ltr_o_odul.mp3",
+      "text": "Düt düt! Otobüs durağa vardı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_o": {
+      "file": "hedef_o.mp3",
+      "text": "Şimdi /o/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_on": {
+      "file": "hec_on.mp3",
+      "text": "on",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_no": {
+      "file": "hec_no.mp3",
+      "text": "no",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ol": {
+      "file": "hec_ol.mp3",
+      "text": "ol",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_lo": {
+      "file": "hec_lo.mp3",
+      "text": "lo",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_on": {
+      "file": "kel_on.mp3",
+      "text": "on",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_ot": {
+      "file": "kel_ot.mp3",
+      "text": "ot",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_oto": {
+      "file": "kel_oto.mp3",
+      "text": "oto",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_otel": {
+      "file": "kel_otel.mp3",
+      "text": "otel",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_o": {
+      "file": "cum_o.mp3",
+      "text": "Ela, on lale al.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_k": {
+      "file": "ses_k.mp3",
+      "text": "/k/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_kelebek": {
+      "file": "kel_kelebek.mp3",
+      "text": "kelebek",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_k_tani": {
+      "file": "ltr_k_tani.mp3",
+      "text": "Kelebek kelimesini dinle. İlk sesi /k/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_k_izle": {
+      "file": "ltr_k_izle.mp3",
+      "text": "Önce beni izle. Işık nereye gidiyor?",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_k_yaz_kucuk": {
+      "file": "ltr_k_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük k harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_k_yaz_buyuk": {
+      "file": "ltr_k_yaz_buyuk.mp3",
+      "text": "Şimdi büyük K harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_k_oyna": {
+      "file": "ltr_k_oyna.mp3",
+      "text": "Kanatlar açıldı! Kelebek çiçeklere uçuyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_k_oku": {
+      "file": "ltr_k_oku.mp3",
+      "text": "Hadi birlikte okuyalım. Önce dinle, sonra tekrar et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_k_odul": {
+      "file": "ltr_k_odul.mp3",
+      "text": "Pır pır! Kelebek sana teşekkür ediyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_k": {
+      "file": "hedef_k.mp3",
+      "text": "Şimdi /k/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_ak": {
+      "file": "hec_ak.mp3",
+      "text": "ak",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ek": {
+      "file": "hec_ek.mp3",
+      "text": "ek",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ka": {
+      "file": "hec_ka.mp3",
+      "text": "ka",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ke": {
+      "file": "hec_ke.mp3",
+      "text": "ke",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_kek": {
+      "file": "kel_kek.mp3",
+      "text": "kek",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_kale": {
+      "file": "kel_kale.mp3",
+      "text": "kale",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_kilo": {
+      "file": "kel_kilo.mp3",
+      "text": "kilo",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_leke": {
+      "file": "kel_leke.mp3",
+      "text": "leke",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_k": {
+      "file": "cum_k.mp3",
+      "text": "Anne, kek al.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_u": {
+      "file": "ses_u.mp3",
+      "text": "/u/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_uchak": {
+      "file": "kel_uchak.mp3",
+      "text": "uçak",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_u_tani": {
+      "file": "ltr_u_tani.mp3",
+      "text": "Uçak kelimesini dinle. İlk sesi /u/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_u_izle": {
+      "file": "ltr_u_izle.mp3",
+      "text": "Gözlerin ışıkta olsun. Şimdi çiziyorum.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_u_yaz_kucuk": {
+      "file": "ltr_u_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük u harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_u_yaz_buyuk": {
+      "file": "ltr_u_yaz_buyuk.mp3",
+      "text": "Şimdi büyük U harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_u_oyna": {
+      "file": "ltr_u_oyna.mp3",
+      "text": "Vıın! Uçak bulutların arasından süzülüyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_u_oku": {
+      "file": "ltr_u_oku.mp3",
+      "text": "Kartlara dokun. Her birini sesli oku.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_u_odul": {
+      "file": "ltr_u_odul.mp3",
+      "text": "Harika uçuş! Uçak yere indi.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_u": {
+      "file": "hedef_u.mp3",
+      "text": "Şimdi /u/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_uk": {
+      "file": "hec_uk.mp3",
+      "text": "uk",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ku": {
+      "file": "hec_ku.mp3",
+      "text": "ku",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ut": {
+      "file": "hec_ut.mp3",
+      "text": "ut",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_tu": {
+      "file": "hec_tu.mp3",
+      "text": "tu",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_okul": {
+      "file": "kel_okul.mp3",
+      "text": "okul",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_kutu": {
+      "file": "kel_kutu.mp3",
+      "text": "kutu",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_koku": {
+      "file": "kel_koku.mp3",
+      "text": "koku",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_kule": {
+      "file": "kel_kule.mp3",
+      "text": "kule",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_u": {
+      "file": "cum_u.mp3",
+      "text": "Nil, kutu al.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_r": {
+      "file": "ses_r.mp3",
+      "text": "/r/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_roket": {
+      "file": "kel_roket.mp3",
+      "text": "roket",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_r_tani": {
+      "file": "ltr_r_tani.mp3",
+      "text": "Roket kelimesini dinle. İlk sesi /r/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_r_izle": {
+      "file": "ltr_r_izle.mp3",
+      "text": "Işık kalemimi izle. Nereden başladığıma bak.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_r_yaz_kucuk": {
+      "file": "ltr_r_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük r harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_r_yaz_buyuk": {
+      "file": "ltr_r_yaz_buyuk.mp3",
+      "text": "Şimdi büyük R harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_r_oyna": {
+      "file": "ltr_r_oyna.mp3",
+      "text": "Üç, iki, bir! Roket yıldızlara fırlıyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_r_oku": {
+      "file": "ltr_r_oku.mp3",
+      "text": "Şimdi okuma zamanı. Karta dokun, dinle, sonra sen söyle.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_r_odul": {
+      "file": "ltr_r_odul.mp3",
+      "text": "Uzaydayız! Roketin harika uçtu.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_r": {
+      "file": "hedef_r.mp3",
+      "text": "Şimdi /r/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_ar": {
+      "file": "hec_ar.mp3",
+      "text": "ar",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_er": {
+      "file": "hec_er.mp3",
+      "text": "er",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ra": {
+      "file": "hec_ra.mp3",
+      "text": "ra",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_re": {
+      "file": "hec_re.mp3",
+      "text": "re",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_kar": {
+      "file": "kel_kar.mp3",
+      "text": "kar",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_r": {
+      "file": "cum_r.mp3",
+      "text": "Nur, nar al.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_ih": {
+      "file": "ses_ih.mp3",
+      "text": "/ı/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_ihrmak": {
+      "file": "kel_ihrmak.mp3",
+      "text": "ırmak",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_ih_tani": {
+      "file": "ltr_ih_tani.mp3",
+      "text": "Irmak kelimesini dinle. İlk sesi /ı/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ih_izle": {
+      "file": "ltr_ih_izle.mp3",
+      "text": "Önce beni izle. Işık nereye gidiyor?",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ih_yaz_kucuk": {
+      "file": "ltr_ih_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük ı harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ih_yaz_buyuk": {
+      "file": "ltr_ih_yaz_buyuk.mp3",
+      "text": "Şimdi büyük I harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ih_oyna": {
+      "file": "ltr_ih_oyna.mp3",
+      "text": "Şelale aktı! Sular gölete dökülüyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ih_oku": {
+      "file": "ltr_ih_oku.mp3",
+      "text": "Hadi birlikte okuyalım. Önce dinle, sonra tekrar et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ih_odul": {
+      "file": "ltr_ih_odul.mp3",
+      "text": "Şırıl şırıl! Irmak senin sayende aktı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ih_eksik": {
+      "file": "ltr_ih_eksik.mp3",
+      "text": "Bu ses /ı/. Bu harfin üstüne nokta koymuyoruz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_ih": {
+      "file": "hedef_ih.mp3",
+      "text": "Şimdi /ı/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_ihk": {
+      "file": "hec_ihk.mp3",
+      "text": "ık",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_kih": {
+      "file": "hec_kih.mp3",
+      "text": "kı",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ihr": {
+      "file": "hec_ihr.mp3",
+      "text": "ır",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_rih": {
+      "file": "hec_rih.mp3",
+      "text": "rı",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_kihrk": {
+      "file": "kel_kihrk.mp3",
+      "text": "kırk",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_altih": {
+      "file": "kel_altih.mp3",
+      "text": "altı",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_akihl": {
+      "file": "kel_akihl.mp3",
+      "text": "akıl",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_ih": {
+      "file": "cum_ih.mp3",
+      "text": "Kırk arı.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_m": {
+      "file": "ses_m.mp3",
+      "text": "/m/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_maymun": {
+      "file": "kel_maymun.mp3",
+      "text": "maymun",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_m_tani": {
+      "file": "ltr_m_tani.mp3",
+      "text": "Maymun kelimesini dinle. İlk sesi /m/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_m_izle": {
+      "file": "ltr_m_izle.mp3",
+      "text": "Gözlerin ışıkta olsun. Şimdi çiziyorum.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_m_yaz_kucuk": {
+      "file": "ltr_m_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük m harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_m_yaz_buyuk": {
+      "file": "ltr_m_yaz_buyuk.mp3",
+      "text": "Şimdi büyük M harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_m_oyna": {
+      "file": "ltr_m_oyna.mp3",
+      "text": "Maymun tepelerde zıplıyor. Muzları topla!",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_m_oku": {
+      "file": "ltr_m_oku.mp3",
+      "text": "Kartlara dokun. Her birini sesli oku.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_m_odul": {
+      "file": "ltr_m_odul.mp3",
+      "text": "Yuppi! Bütün muzlar sepette.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_m": {
+      "file": "hedef_m.mp3",
+      "text": "Şimdi /m/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_am": {
+      "file": "hec_am.mp3",
+      "text": "am",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_em": {
+      "file": "hec_em.mp3",
+      "text": "em",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ma": {
+      "file": "hec_ma.mp3",
+      "text": "ma",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_me": {
+      "file": "hec_me.mp3",
+      "text": "me",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_mama": {
+      "file": "kel_mama.mp3",
+      "text": "mama",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_mum": {
+      "file": "kel_mum.mp3",
+      "text": "mum",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_kum": {
+      "file": "kel_kum.mp3",
+      "text": "kum",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_m": {
+      "file": "cum_m.mp3",
+      "text": "Mert, elma al.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_ue": {
+      "file": "ses_ue.mp3",
+      "text": "/ü/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_uezuem": {
+      "file": "kel_uezuem.mp3",
+      "text": "üzüm",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_ue_tani": {
+      "file": "ltr_ue_tani.mp3",
+      "text": "Üzüm kelimesini dinle. İlk sesi /ü/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ue_izle": {
+      "file": "ltr_ue_izle.mp3",
+      "text": "Işık kalemimi izle. Nereden başladığıma bak.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ue_yaz_kucuk": {
+      "file": "ltr_ue_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük ü harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ue_yaz_buyuk": {
+      "file": "ltr_ue_yaz_buyuk.mp3",
+      "text": "Şimdi büyük Ü harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ue_oyna": {
+      "file": "ltr_ue_oyna.mp3",
+      "text": "Plop plop! Üzümler kaseye düştü.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ue_oku": {
+      "file": "ltr_ue_oku.mp3",
+      "text": "Şimdi okuma zamanı. Karta dokun, dinle, sonra sen söyle.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ue_odul": {
+      "file": "ltr_ue_odul.mp3",
+      "text": "Kase doldu. Afiyet olsun!",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ue_eksik": {
+      "file": "ltr_ue_eksik.mp3",
+      "text": "Bu ses /ü/. U harfinin üstüne iki nokta koyalım.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_ue": {
+      "file": "hedef_ue.mp3",
+      "text": "Şimdi /ü/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_uen": {
+      "file": "hec_uen.mp3",
+      "text": "ün",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_nue": {
+      "file": "hec_nue.mp3",
+      "text": "nü",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_uek": {
+      "file": "hec_uek.mp3",
+      "text": "ük",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_kue": {
+      "file": "hec_kue.mp3",
+      "text": "kü",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_uetue": {
+      "file": "kel_uetue.mp3",
+      "text": "ütü",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_kueme": {
+      "file": "kel_kueme.mp3",
+      "text": "küme",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_kuerek": {
+      "file": "kel_kuerek.mp3",
+      "text": "kürek",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_uenlue": {
+      "file": "kel_uenlue.mp3",
+      "text": "ünlü",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_ue": {
+      "file": "cum_ue.mp3",
+      "text": "Ümit, ütü al.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_s": {
+      "file": "ses_s.mp3",
+      "text": "/s/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_salihncak": {
+      "file": "kel_salihncak.mp3",
+      "text": "salıncak",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_s_tani": {
+      "file": "ltr_s_tani.mp3",
+      "text": "Salıncak kelimesini dinle. İlk sesi /s/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_s_izle": {
+      "file": "ltr_s_izle.mp3",
+      "text": "Önce beni izle. Işık nereye gidiyor?",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_s_yaz_kucuk": {
+      "file": "ltr_s_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük s harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_s_yaz_buyuk": {
+      "file": "ltr_s_yaz_buyuk.mp3",
+      "text": "Şimdi büyük S harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_s_oyna": {
+      "file": "ltr_s_oyna.mp3",
+      "text": "Viii! Küçük Gölge kaydıraktan kayıyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_s_oku": {
+      "file": "ltr_s_oku.mp3",
+      "text": "Hadi birlikte okuyalım. Önce dinle, sonra tekrar et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_s_odul": {
+      "file": "ltr_s_odul.mp3",
+      "text": "Harika kaydın! Bir daha kayalım mı?",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_s": {
+      "file": "hedef_s.mp3",
+      "text": "Şimdi /s/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_as": {
+      "file": "hec_as.mp3",
+      "text": "as",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_es": {
+      "file": "hec_es.mp3",
+      "text": "es",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_sa": {
+      "file": "hec_sa.mp3",
+      "text": "sa",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_se": {
+      "file": "hec_se.mp3",
+      "text": "se",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_ses": {
+      "file": "kel_ses.mp3",
+      "text": "ses",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_suet": {
+      "file": "kel_suet.mp3",
+      "text": "süt",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_saat": {
+      "file": "kel_saat.mp3",
+      "text": "saat",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_simit": {
+      "file": "kel_simit.mp3",
+      "text": "simit",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_s": {
+      "file": "cum_s.mp3",
+      "text": "Suna, simit al.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_oe": {
+      "file": "ses_oe.mp3",
+      "text": "/ö/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_oerdek": {
+      "file": "kel_oerdek.mp3",
+      "text": "ördek",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_oe_tani": {
+      "file": "ltr_oe_tani.mp3",
+      "text": "Ördek kelimesini dinle. İlk sesi /ö/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_oe_izle": {
+      "file": "ltr_oe_izle.mp3",
+      "text": "Gözlerin ışıkta olsun. Şimdi çiziyorum.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_oe_yaz_kucuk": {
+      "file": "ltr_oe_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük ö harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_oe_yaz_buyuk": {
+      "file": "ltr_oe_yaz_buyuk.mp3",
+      "text": "Şimdi büyük Ö harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_oe_oyna": {
+      "file": "ltr_oe_oyna.mp3",
+      "text": "İki nokta, iki yavru ördek oldu! Vak vak.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_oe_oku": {
+      "file": "ltr_oe_oku.mp3",
+      "text": "Kartlara dokun. Her birini sesli oku.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_oe_odul": {
+      "file": "ltr_oe_odul.mp3",
+      "text": "Yavrular annesine kavuştu. Aferin sana!",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_oe_eksik": {
+      "file": "ltr_oe_eksik.mp3",
+      "text": "Bu ses /ö/. O harfinin üstüne iki nokta koyalım.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_oe": {
+      "file": "hedef_oe.mp3",
+      "text": "Şimdi /ö/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_oen": {
+      "file": "hec_oen.mp3",
+      "text": "ön",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_noe": {
+      "file": "hec_noe.mp3",
+      "text": "nö",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_oek": {
+      "file": "hec_oek.mp3",
+      "text": "ök",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_koe": {
+      "file": "hec_koe.mp3",
+      "text": "kö",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_oen": {
+      "file": "kel_oen.mp3",
+      "text": "ön",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_koek": {
+      "file": "kel_koek.mp3",
+      "text": "kök",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_oertue": {
+      "file": "kel_oertue.mp3",
+      "text": "örtü",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_koemuer": {
+      "file": "kel_koemuer.mp3",
+      "text": "kömür",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_oe": {
+      "file": "cum_oe.mp3",
+      "text": "Ömer, örtü al.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_y": {
+      "file": "ses_y.mp3",
+      "text": "/y/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_yihldihz": {
+      "file": "kel_yihldihz.mp3",
+      "text": "yıldız",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_y_tani": {
+      "file": "ltr_y_tani.mp3",
+      "text": "Yıldız kelimesini dinle. İlk sesi /y/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_y_izle": {
+      "file": "ltr_y_izle.mp3",
+      "text": "Işık kalemimi izle. Nereden başladığıma bak.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_y_yaz_kucuk": {
+      "file": "ltr_y_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük y harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_y_yaz_buyuk": {
+      "file": "ltr_y_yaz_buyuk.mp3",
+      "text": "Şimdi büyük Y harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_y_oyna": {
+      "file": "ltr_y_oyna.mp3",
+      "text": "Kayan yıldızlar buluştu! Gökyüzü parladı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_y_oku": {
+      "file": "ltr_y_oku.mp3",
+      "text": "Şimdi okuma zamanı. Karta dokun, dinle, sonra sen söyle.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_y_odul": {
+      "file": "ltr_y_odul.mp3",
+      "text": "Işıl ışıl! Dilek yıldızı uyandı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_y": {
+      "file": "hedef_y.mp3",
+      "text": "Şimdi /y/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_ay": {
+      "file": "hec_ay.mp3",
+      "text": "ay",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ey": {
+      "file": "hec_ey.mp3",
+      "text": "ey",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ya": {
+      "file": "hec_ya.mp3",
+      "text": "ya",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ye": {
+      "file": "hec_ye.mp3",
+      "text": "ye",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_ay": {
+      "file": "kel_ay.mp3",
+      "text": "ay",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_yol": {
+      "file": "kel_yol.mp3",
+      "text": "yol",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_yuen": {
+      "file": "kel_yuen.mp3",
+      "text": "yün",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_oyun": {
+      "file": "kel_oyun.mp3",
+      "text": "oyun",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_y": {
+      "file": "cum_y.mp3",
+      "text": "Oya, oyun oyna.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_d": {
+      "file": "ses_d.mp3",
+      "text": "/d/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_dondurma": {
+      "file": "kel_dondurma.mp3",
+      "text": "dondurma",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_d_tani": {
+      "file": "ltr_d_tani.mp3",
+      "text": "Dondurma kelimesini dinle. İlk sesi /d/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_d_izle": {
+      "file": "ltr_d_izle.mp3",
+      "text": "Önce beni izle. Işık nereye gidiyor?",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_d_yaz_kucuk": {
+      "file": "ltr_d_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük d harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_d_yaz_buyuk": {
+      "file": "ltr_d_yaz_buyuk.mp3",
+      "text": "Şimdi büyük D harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_d_oyna": {
+      "file": "ltr_d_oyna.mp3",
+      "text": "Kalıp kapandı! Dondurma topları içeride kaldı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_d_oku": {
+      "file": "ltr_d_oku.mp3",
+      "text": "Hadi birlikte okuyalım. Önce dinle, sonra tekrar et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_d_odul": {
+      "file": "ltr_d_odul.mp3",
+      "text": "Kocaman bir dondurma yaptık!",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_d_eksik": {
+      "file": "ltr_d_eksik.mp3",
+      "text": "Toplar kaçıyor! Çizgini kapatmayı unutma.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_d": {
+      "file": "hedef_d.mp3",
+      "text": "Şimdi /d/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_ad": {
+      "file": "hec_ad.mp3",
+      "text": "ad",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ed": {
+      "file": "hec_ed.mp3",
+      "text": "ed",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_da": {
+      "file": "hec_da.mp3",
+      "text": "da",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_de": {
+      "file": "hec_de.mp3",
+      "text": "de",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_dede": {
+      "file": "kel_dede.mp3",
+      "text": "dede",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_dere": {
+      "file": "kel_dere.mp3",
+      "text": "dere",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_dut": {
+      "file": "kel_dut.mp3",
+      "text": "dut",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_oda": {
+      "file": "kel_oda.mp3",
+      "text": "oda",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_d": {
+      "file": "cum_d.mp3",
+      "text": "Dede, dut ye.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_z": {
+      "file": "ses_z.mp3",
+      "text": "/z/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_zebra": {
+      "file": "kel_zebra.mp3",
+      "text": "zebra",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_z_tani": {
+      "file": "ltr_z_tani.mp3",
+      "text": "Zebra kelimesini dinle. İlk sesi /z/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_z_izle": {
+      "file": "ltr_z_izle.mp3",
+      "text": "Gözlerin ışıkta olsun. Şimdi çiziyorum.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_z_yaz_kucuk": {
+      "file": "ltr_z_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük z harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_z_yaz_buyuk": {
+      "file": "ltr_z_yaz_buyuk.mp3",
+      "text": "Şimdi büyük Z harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_z_oyna": {
+      "file": "ltr_z_oyna.mp3",
+      "text": "Zıp zıp! Küçük Gölge zikzak merdivenden çıkıyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_z_oku": {
+      "file": "ltr_z_oku.mp3",
+      "text": "Kartlara dokun. Her birini sesli oku.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_z_odul": {
+      "file": "ltr_z_odul.mp3",
+      "text": "Zebra sana teşekkür ediyor. Harikasın!",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_z": {
+      "file": "hedef_z.mp3",
+      "text": "Şimdi /z/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_az": {
+      "file": "hec_az.mp3",
+      "text": "az",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ez": {
+      "file": "hec_ez.mp3",
+      "text": "ez",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_za": {
+      "file": "hec_za.mp3",
+      "text": "za",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ze": {
+      "file": "hec_ze.mp3",
+      "text": "ze",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_yuez": {
+      "file": "kel_yuez.mp3",
+      "text": "yüz",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_kaz": {
+      "file": "kel_kaz.mp3",
+      "text": "kaz",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_deniz": {
+      "file": "kel_deniz.mp3",
+      "text": "deniz",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_z": {
+      "file": "cum_z.mp3",
+      "text": "Deniz, üzüm ye.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_ch": {
+      "file": "ses_ch.mp3",
+      "text": "/ç/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_chilek": {
+      "file": "kel_chilek.mp3",
+      "text": "çilek",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_ch_tani": {
+      "file": "ltr_ch_tani.mp3",
+      "text": "Çilek kelimesini dinle. İlk sesi /ç/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ch_izle": {
+      "file": "ltr_ch_izle.mp3",
+      "text": "Işık kalemimi izle. Nereden başladığıma bak.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ch_yaz_kucuk": {
+      "file": "ltr_ch_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük ç harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ch_yaz_buyuk": {
+      "file": "ltr_ch_yaz_buyuk.mp3",
+      "text": "Şimdi büyük Ç harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ch_oyna": {
+      "file": "ltr_ch_oyna.mp3",
+      "text": "Çengel kanca oldu! Çilekleri sepete topla.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ch_oku": {
+      "file": "ltr_ch_oku.mp3",
+      "text": "Şimdi okuma zamanı. Karta dokun, dinle, sonra sen söyle.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_ch_odul": {
+      "file": "ltr_ch_odul.mp3",
+      "text": "Nefis çilekler! Sepet doldu.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_ch": {
+      "file": "hedef_ch.mp3",
+      "text": "Şimdi /ç/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_ach": {
+      "file": "hec_ach.mp3",
+      "text": "aç",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ech": {
+      "file": "hec_ech.mp3",
+      "text": "eç",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_cha": {
+      "file": "hec_cha.mp3",
+      "text": "ça",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_che": {
+      "file": "hec_che.mp3",
+      "text": "çe",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_chay": {
+      "file": "kel_chay.mp3",
+      "text": "çay",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_uech": {
+      "file": "kel_uech.mp3",
+      "text": "üç",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_chichek": {
+      "file": "kel_chichek.mp3",
+      "text": "çiçek",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_ch": {
+      "file": "cum_ch.mp3",
+      "text": "Çetin, çay iç.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_b": {
+      "file": "ses_b.mp3",
+      "text": "/b/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_balon": {
+      "file": "kel_balon.mp3",
+      "text": "balon",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_b_tani": {
+      "file": "ltr_b_tani.mp3",
+      "text": "Balon kelimesini dinle. İlk sesi /b/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_b_izle": {
+      "file": "ltr_b_izle.mp3",
+      "text": "Önce beni izle. Işık nereye gidiyor?",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_b_yaz_kucuk": {
+      "file": "ltr_b_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük b harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_b_yaz_buyuk": {
+      "file": "ltr_b_yaz_buyuk.mp3",
+      "text": "Şimdi büyük B harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_b_oyna": {
+      "file": "ltr_b_oyna.mp3",
+      "text": "B harfin trambolin oldu! Zıpla, balonları patlat.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_b_oku": {
+      "file": "ltr_b_oku.mp3",
+      "text": "Hadi birlikte okuyalım. Önce dinle, sonra tekrar et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_b_odul": {
+      "file": "ltr_b_odul.mp3",
+      "text": "Pat pat! Bütün balonlar patladı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_b": {
+      "file": "hedef_b.mp3",
+      "text": "Şimdi /b/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_ab": {
+      "file": "hec_ab.mp3",
+      "text": "ab",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_eb": {
+      "file": "hec_eb.mp3",
+      "text": "eb",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ba": {
+      "file": "hec_ba.mp3",
+      "text": "ba",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_be": {
+      "file": "hec_be.mp3",
+      "text": "be",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_bal": {
+      "file": "kel_bal.mp3",
+      "text": "bal",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_bebek": {
+      "file": "kel_bebek.mp3",
+      "text": "bebek",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_baba": {
+      "file": "kel_baba.mp3",
+      "text": "baba",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_b": {
+      "file": "cum_b.mp3",
+      "text": "Baba, bal al.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_g": {
+      "file": "ses_g.mp3",
+      "text": "/g/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_gemi": {
+      "file": "kel_gemi.mp3",
+      "text": "gemi",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_g_tani": {
+      "file": "ltr_g_tani.mp3",
+      "text": "Gemi kelimesini dinle. İlk sesi /g/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_g_izle": {
+      "file": "ltr_g_izle.mp3",
+      "text": "Gözlerin ışıkta olsun. Şimdi çiziyorum.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_g_yaz_kucuk": {
+      "file": "ltr_g_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük g harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_g_yaz_buyuk": {
+      "file": "ltr_g_yaz_buyuk.mp3",
+      "text": "Şimdi büyük G harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_g_oyna": {
+      "file": "ltr_g_oyna.mp3",
+      "text": "Gemi denize açıldı! Dalgalarda süzülüyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_g_oku": {
+      "file": "ltr_g_oku.mp3",
+      "text": "Kartlara dokun. Her birini sesli oku.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_g_odul": {
+      "file": "ltr_g_odul.mp3",
+      "text": "Düüt! Gemi adaya vardı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_g": {
+      "file": "hedef_g.mp3",
+      "text": "Şimdi /g/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_ag": {
+      "file": "hec_ag.mp3",
+      "text": "ag",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_eg": {
+      "file": "hec_eg.mp3",
+      "text": "eg",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ga": {
+      "file": "hec_ga.mp3",
+      "text": "ga",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ge": {
+      "file": "hec_ge.mp3",
+      "text": "ge",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_guel": {
+      "file": "kel_guel.mp3",
+      "text": "gül",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_goez": {
+      "file": "kel_goez.mp3",
+      "text": "göz",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_goek": {
+      "file": "kel_goek.mp3",
+      "text": "gök",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_g": {
+      "file": "cum_g.mp3",
+      "text": "Gül, gemiye bak.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_c": {
+      "file": "ses_c.mp3",
+      "text": "/c/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_civciv": {
+      "file": "kel_civciv.mp3",
+      "text": "civciv",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_c_tani": {
+      "file": "ltr_c_tani.mp3",
+      "text": "Civciv kelimesini dinle. İlk sesi /c/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_c_izle": {
+      "file": "ltr_c_izle.mp3",
+      "text": "Işık kalemimi izle. Nereden başladığıma bak.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_c_yaz_kucuk": {
+      "file": "ltr_c_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük c harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_c_yaz_buyuk": {
+      "file": "ltr_c_yaz_buyuk.mp3",
+      "text": "Şimdi büyük C harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_c_oyna": {
+      "file": "ltr_c_oyna.mp3",
+      "text": "Yumurta yuvarlandı! Civciv yuvadan çıktı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_c_oku": {
+      "file": "ltr_c_oku.mp3",
+      "text": "Şimdi okuma zamanı. Karta dokun, dinle, sonra sen söyle.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_c_odul": {
+      "file": "ltr_c_odul.mp3",
+      "text": "Cik cik! Civciv sana sarıldı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_c_eksik": {
+      "file": "ltr_c_eksik.mp3",
+      "text": "Bu ses /c/. Bu harfin altında çengel yok.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_c": {
+      "file": "hedef_c.mp3",
+      "text": "Şimdi /c/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_ac": {
+      "file": "hec_ac.mp3",
+      "text": "ac",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ec": {
+      "file": "hec_ec.mp3",
+      "text": "ec",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ca": {
+      "file": "hec_ca.mp3",
+      "text": "ca",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ce": {
+      "file": "hec_ce.mp3",
+      "text": "ce",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_cam": {
+      "file": "kel_cam.mp3",
+      "text": "cam",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_gece": {
+      "file": "kel_gece.mp3",
+      "text": "gece",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_cuma": {
+      "file": "kel_cuma.mp3",
+      "text": "cuma",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_ceket": {
+      "file": "kel_ceket.mp3",
+      "text": "ceket",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_c": {
+      "file": "cum_c.mp3",
+      "text": "Cem, ceket giy.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_sh": {
+      "file": "ses_sh.mp3",
+      "text": "/ş/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_shemsiye": {
+      "file": "kel_shemsiye.mp3",
+      "text": "şemsiye",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_sh_tani": {
+      "file": "ltr_sh_tani.mp3",
+      "text": "Şemsiye kelimesini dinle. İlk sesi /ş/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_sh_izle": {
+      "file": "ltr_sh_izle.mp3",
+      "text": "Önce beni izle. Işık nereye gidiyor?",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_sh_yaz_kucuk": {
+      "file": "ltr_sh_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük ş harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_sh_yaz_buyuk": {
+      "file": "ltr_sh_yaz_buyuk.mp3",
+      "text": "Şimdi büyük Ş harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_sh_oyna": {
+      "file": "ltr_sh_oyna.mp3",
+      "text": "Şemsiye açıldı! Damlalar üstünden sekiyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_sh_oku": {
+      "file": "ltr_sh_oku.mp3",
+      "text": "Hadi birlikte okuyalım. Önce dinle, sonra tekrar et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_sh_odul": {
+      "file": "ltr_sh_odul.mp3",
+      "text": "Hiç ıslanmadık! Harikasın.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_sh_eksik": {
+      "file": "ltr_sh_eksik.mp3",
+      "text": "Bu ses /ş/. /s/ harfinin altına küçük çengeli ekle.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_sh": {
+      "file": "hedef_sh.mp3",
+      "text": "Şimdi /ş/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_ash": {
+      "file": "hec_ash.mp3",
+      "text": "aş",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_esh": {
+      "file": "hec_esh.mp3",
+      "text": "eş",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_sha": {
+      "file": "hec_sha.mp3",
+      "text": "şa",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_she": {
+      "file": "hec_she.mp3",
+      "text": "şe",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_kush": {
+      "file": "kel_kush.mp3",
+      "text": "kuş",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_sheker": {
+      "file": "kel_sheker.mp3",
+      "text": "şeker",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_shishe": {
+      "file": "kel_shishe.mp3",
+      "text": "şişe",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_guenesh": {
+      "file": "kel_guenesh.mp3",
+      "text": "güneş",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_sh": {
+      "file": "cum_sh.mp3",
+      "text": "Şule, kuşa bak.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_p": {
+      "file": "ses_p.mp3",
+      "text": "/p/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_penguen": {
+      "file": "kel_penguen.mp3",
+      "text": "penguen",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_p_tani": {
+      "file": "ltr_p_tani.mp3",
+      "text": "Penguen kelimesini dinle. İlk sesi /p/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_p_izle": {
+      "file": "ltr_p_izle.mp3",
+      "text": "Gözlerin ışıkta olsun. Şimdi çiziyorum.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_p_yaz_kucuk": {
+      "file": "ltr_p_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük p harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_p_yaz_buyuk": {
+      "file": "ltr_p_yaz_buyuk.mp3",
+      "text": "Şimdi büyük P harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_p_oyna": {
+      "file": "ltr_p_oyna.mp3",
+      "text": "Viii! Penguen buz tepesinden kayıyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_p_oku": {
+      "file": "ltr_p_oku.mp3",
+      "text": "Kartlara dokun. Her birini sesli oku.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_p_odul": {
+      "file": "ltr_p_odul.mp3",
+      "text": "Harika kayış! Penguen seni alkışlıyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_p_eksik": {
+      "file": "ltr_p_eksik.mp3",
+      "text": "Bu ses /p/. /r/ harfine benziyor ama ayağı yok.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_p": {
+      "file": "hedef_p.mp3",
+      "text": "Şimdi /p/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_ap": {
+      "file": "hec_ap.mp3",
+      "text": "ap",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ep": {
+      "file": "hec_ep.mp3",
+      "text": "ep",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_pa": {
+      "file": "hec_pa.mp3",
+      "text": "pa",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_pe": {
+      "file": "hec_pe.mp3",
+      "text": "pe",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_park": {
+      "file": "kel_park.mp3",
+      "text": "park",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_pasta": {
+      "file": "kel_pasta.mp3",
+      "text": "pasta",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_top": {
+      "file": "kel_top.mp3",
+      "text": "top",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_kapih": {
+      "file": "kel_kapih.mp3",
+      "text": "kapı",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_p": {
+      "file": "cum_p.mp3",
+      "text": "Pınar, parka git.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_h": {
+      "file": "ses_h.mp3",
+      "text": "/h/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_helikopter": {
+      "file": "kel_helikopter.mp3",
+      "text": "helikopter",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_h_tani": {
+      "file": "ltr_h_tani.mp3",
+      "text": "Helikopter kelimesini dinle. İlk sesi /h/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_h_izle": {
+      "file": "ltr_h_izle.mp3",
+      "text": "Işık kalemimi izle. Nereden başladığıma bak.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_h_yaz_kucuk": {
+      "file": "ltr_h_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük h harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_h_yaz_buyuk": {
+      "file": "ltr_h_yaz_buyuk.mp3",
+      "text": "Şimdi büyük H harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_h_oyna": {
+      "file": "ltr_h_oyna.mp3",
+      "text": "Pist hazır! Helikopter H harfine kondu.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_h_oku": {
+      "file": "ltr_h_oku.mp3",
+      "text": "Şimdi okuma zamanı. Karta dokun, dinle, sonra sen söyle.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_h_odul": {
+      "file": "ltr_h_odul.mp3",
+      "text": "Harika iniş, kaptan!",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_h": {
+      "file": "hedef_h.mp3",
+      "text": "Şimdi /h/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_ah": {
+      "file": "hec_ah.mp3",
+      "text": "ah",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_eh": {
+      "file": "hec_eh.mp3",
+      "text": "eh",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ha": {
+      "file": "hec_ha.mp3",
+      "text": "ha",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_he": {
+      "file": "hec_he.mp3",
+      "text": "he",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_halih": {
+      "file": "kel_halih.mp3",
+      "text": "halı",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_horoz": {
+      "file": "kel_horoz.mp3",
+      "text": "horoz",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_hediye": {
+      "file": "kel_hediye.mp3",
+      "text": "hediye",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_shehir": {
+      "file": "kel_shehir.mp3",
+      "text": "şehir",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_h": {
+      "file": "cum_h.mp3",
+      "text": "Hasan, halı sil.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_v": {
+      "file": "ses_v.mp3",
+      "text": "/v/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_vapur": {
+      "file": "kel_vapur.mp3",
+      "text": "vapur",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_v_tani": {
+      "file": "ltr_v_tani.mp3",
+      "text": "Vapur kelimesini dinle. İlk sesi /v/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_v_izle": {
+      "file": "ltr_v_izle.mp3",
+      "text": "Önce beni izle. Işık nereye gidiyor?",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_v_yaz_kucuk": {
+      "file": "ltr_v_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük v harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_v_yaz_buyuk": {
+      "file": "ltr_v_yaz_buyuk.mp3",
+      "text": "Şimdi büyük V harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_v_oyna": {
+      "file": "ltr_v_oyna.mp3",
+      "text": "Rüzgâr esti! Vapur denizde ilerliyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_v_oku": {
+      "file": "ltr_v_oku.mp3",
+      "text": "Hadi birlikte okuyalım. Önce dinle, sonra tekrar et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_v_odul": {
+      "file": "ltr_v_odul.mp3",
+      "text": "Düt düt! Vapur iskeleye vardı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_v": {
+      "file": "hedef_v.mp3",
+      "text": "Şimdi /v/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_av": {
+      "file": "hec_av.mp3",
+      "text": "av",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ev": {
+      "file": "hec_ev.mp3",
+      "text": "ev",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_va": {
+      "file": "hec_va.mp3",
+      "text": "va",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ve": {
+      "file": "hec_ve.mp3",
+      "text": "ve",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_ev": {
+      "file": "kel_ev.mp3",
+      "text": "ev",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_vazo": {
+      "file": "kel_vazo.mp3",
+      "text": "vazo",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_havuch": {
+      "file": "kel_havuch.mp3",
+      "text": "havuç",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_v": {
+      "file": "cum_v.mp3",
+      "text": "Veli, vazo al.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_gh": {
+      "file": "ses_gh.mp3",
+      "text": "/ğ/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_dagh": {
+      "file": "kel_dagh.mp3",
+      "text": "dağ",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_gh_tani": {
+      "file": "ltr_gh_tani.mp3",
+      "text": "Dağ kelimesini dinle. Sonunda /ğ/ sesi var.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_gh_ekbilgi": {
+      "file": "ltr_gh_ekbilgi.mp3",
+      "text": "Bu ses kelimelerin başında hiç olmaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_gh_izle": {
+      "file": "ltr_gh_izle.mp3",
+      "text": "Gözlerin ışıkta olsun. Şimdi çiziyorum.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_gh_yaz_kucuk": {
+      "file": "ltr_gh_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük ğ harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_gh_yaz_buyuk": {
+      "file": "ltr_gh_yaz_buyuk.mp3",
+      "text": "Şimdi büyük Ğ harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_gh_oyna": {
+      "file": "ltr_gh_oyna.mp3",
+      "text": "Şapka gökkuşağı oldu! Dağların üstünden uçuyoruz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_gh_oku": {
+      "file": "ltr_gh_oku.mp3",
+      "text": "Kartlara dokun. Her birini sesli oku.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_gh_odul": {
+      "file": "ltr_gh_odul.mp3",
+      "text": "Harika uçuş! Şapkayı unutmadın.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_gh_eksik": {
+      "file": "ltr_gh_eksik.mp3",
+      "text": "Bu ses /ğ/. /g/ harfinin üstüne şapkasını koyalım.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_gh": {
+      "file": "hedef_gh.mp3",
+      "text": "Şimdi /ğ/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_agh": {
+      "file": "hec_agh.mp3",
+      "text": "ağ",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_egh": {
+      "file": "hec_egh.mp3",
+      "text": "eğ",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ogh": {
+      "file": "hec_ogh.mp3",
+      "text": "oğ",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ugh": {
+      "file": "hec_ugh.mp3",
+      "text": "uğ",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_aghach": {
+      "file": "kel_aghach.mp3",
+      "text": "ağaç",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_dogha": {
+      "file": "kel_dogha.mp3",
+      "text": "doğa",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_yaghmur": {
+      "file": "kel_yaghmur.mp3",
+      "text": "yağmur",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_gh": {
+      "file": "cum_gh.mp3",
+      "text": "Ali, dağa bak.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_f": {
+      "file": "ses_f.mp3",
+      "text": "/f/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_fener": {
+      "file": "kel_fener.mp3",
+      "text": "fener",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_f_tani": {
+      "file": "ltr_f_tani.mp3",
+      "text": "Fener kelimesini dinle. İlk sesi /f/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_f_izle": {
+      "file": "ltr_f_izle.mp3",
+      "text": "Işık kalemimi izle. Nereden başladığıma bak.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_f_yaz_kucuk": {
+      "file": "ltr_f_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük f harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_f_yaz_buyuk": {
+      "file": "ltr_f_yaz_buyuk.mp3",
+      "text": "Şimdi büyük F harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_f_oyna": {
+      "file": "ltr_f_oyna.mp3",
+      "text": "Fener yandı! Işığı gemilere yol gösteriyor.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_f_oku": {
+      "file": "ltr_f_oku.mp3",
+      "text": "Şimdi okuma zamanı. Karta dokun, dinle, sonra sen söyle.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_f_odul": {
+      "file": "ltr_f_odul.mp3",
+      "text": "Parıl parıl! Her yer aydınlandı.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_f_eksik": {
+      "file": "ltr_f_eksik.mp3",
+      "text": "Bu ses /f/. E harfine benziyor ama alt çizgisi yok.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_f": {
+      "file": "hedef_f.mp3",
+      "text": "Şimdi /f/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_af": {
+      "file": "hec_af.mp3",
+      "text": "af",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ef": {
+      "file": "hec_ef.mp3",
+      "text": "ef",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_fa": {
+      "file": "hec_fa.mp3",
+      "text": "fa",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_fe": {
+      "file": "hec_fe.mp3",
+      "text": "fe",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_fare": {
+      "file": "kel_fare.mp3",
+      "text": "fare",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_fil": {
+      "file": "kel_fil.mp3",
+      "text": "fil",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_fihrihn": {
+      "file": "kel_fihrihn.mp3",
+      "text": "fırın",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_f": {
+      "file": "cum_f.mp3",
+      "text": "Filiz, fener yak.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "ses_j": {
+      "file": "ses_j.mp3",
+      "text": "/j/",
+      "recorded": true,
+      "category": "fonem"
+    },
+    "kel_joele": {
+      "file": "kel_joele.mp3",
+      "text": "jöle",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "ltr_j_tani": {
+      "file": "ltr_j_tani.mp3",
+      "text": "Jöle kelimesini dinle. İlk sesi /j/.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_j_izle": {
+      "file": "ltr_j_izle.mp3",
+      "text": "Önce beni izle. Işık nereye gidiyor?",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_j_yaz_kucuk": {
+      "file": "ltr_j_yaz_kucuk.mp3",
+      "text": "Şimdi sıra sende. Küçük j harfini yeşil noktadan başlayarak yaz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_j_yaz_buyuk": {
+      "file": "ltr_j_yaz_buyuk.mp3",
+      "text": "Şimdi büyük J harfini yaz. Işığı takip et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_j_oyna": {
+      "file": "ltr_j_oyna.mp3",
+      "text": "Jöle kaydırak oldu! Zıp zıp kayıyoruz.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_j_oku": {
+      "file": "ltr_j_oku.mp3",
+      "text": "Hadi birlikte okuyalım. Önce dinle, sonra tekrar et.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "ltr_j_odul": {
+      "file": "ltr_j_odul.mp3",
+      "text": "Bütün sesleri öğrendin! Sen bir okuma kahramanısın.",
+      "recorded": true,
+      "category": "harf"
+    },
+    "hedef_j": {
+      "file": "hedef_j.mp3",
+      "text": "Şimdi /j/ harfini bul.",
+      "recorded": true,
+      "category": "hedef"
+    },
+    "hec_aj": {
+      "file": "hec_aj.mp3",
+      "text": "aj",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ej": {
+      "file": "hec_ej.mp3",
+      "text": "ej",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_ja": {
+      "file": "hec_ja.mp3",
+      "text": "ja",
+      "recorded": true,
+      "category": "hece"
+    },
+    "hec_je": {
+      "file": "hec_je.mp3",
+      "text": "je",
+      "recorded": true,
+      "category": "hece"
+    },
+    "kel_jeton": {
+      "file": "kel_jeton.mp3",
+      "text": "jeton",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_pijama": {
+      "file": "kel_pijama.mp3",
+      "text": "pijama",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_bej": {
+      "file": "kel_bej.mp3",
+      "text": "bej",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "cum_j": {
+      "file": "cum_j.mp3",
+      "text": "Jale, jöle ye.",
+      "recorded": true,
+      "category": "cümle"
+    },
+    "kel_ayih": {
+      "file": "kel_ayih.mp3",
+      "text": "ayı",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_araba": {
+      "file": "kel_araba.mp3",
+      "text": "araba",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "kel_kedi": {
+      "file": "kel_kedi.mp3",
+      "text": "kedi",
+      "recorded": true,
+      "category": "kelime"
+    },
+    "mola_g1_1_giris": {
+      "file": "mola_g1_1_giris.mp3",
+      "text": "Bahçe molası! Söylediğim sesin harfini sepete topla.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g1_1_bitis": {
+      "file": "mola_g1_1_bitis.mp3",
+      "text": "Sepet doldu! Harika yakaladın.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g1_2_giris": {
+      "file": "mola_g1_2_giris.mp3",
+      "text": "Masal zamanı! Dinle ve doğru resme dokun.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g1_2_bitis": {
+      "file": "mola_g1_2_bitis.mp3",
+      "text": "Ne güzel bir masal! Bütün resimleri buldun.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g1_2_sahne1": {
+      "file": "mola_g1_2_sahne1.mp3",
+      "text": "Ela bahçede bir lale gördü. Laleye dokun.",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g1_2_sahne1_ok": {
+      "file": "mola_g1_2_sahne1_ok.mp3",
+      "text": "Lale ne güzel kokuyor!",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g1_2_sahne2": {
+      "file": "mola_g1_2_sahne2.mp3",
+      "text": "Annesi Ela’ya nane verdi. Naneyi bul.",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g1_2_sahne2_ok": {
+      "file": "mola_g1_2_sahne2_ok.mp3",
+      "text": "Mis gibi nane!",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g1_2_sahne3": {
+      "file": "mola_g1_2_sahne3.mp3",
+      "text": "Bahçede bir at koşuyordu. Ata dokun.",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g1_2_sahne3_ok": {
+      "file": "mola_g1_2_sahne3_ok.mp3",
+      "text": "At sevinçle kişnedi!",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g2_1_giris": {
+      "file": "mola_g2_1_giris.mp3",
+      "text": "Bulut kartlarını çevir. Aynı iki harfi eşleştir.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g2_1_bitis": {
+      "file": "mola_g2_1_bitis.mp3",
+      "text": "Bütün çiftleri buldun! Hafızan çok güçlü.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g2_2_giris": {
+      "file": "mola_g2_2_giris.mp3",
+      "text": "Taşlar sırayla parlayacak. Dinle, sonra aynı sırayla dokun.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g2_2_bitis": {
+      "file": "mola_g2_2_bitis.mp3",
+      "text": "Müthiş bir kulak!",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g3_1_giris": {
+      "file": "mola_g3_1_giris.mp3",
+      "text": "Gölette yapraklar yüzüyor. Söylediğim harfin yaprağına dokun.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g3_1_bitis": {
+      "file": "mola_g3_1_bitis.mp3",
+      "text": "Bütün yaprakları buldun!",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g3_2_giris": {
+      "file": "mola_g3_2_giris.mp3",
+      "text": "Gece masalı başlıyor. Dinle ve doğru resme dokun.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g3_2_bitis": {
+      "file": "mola_g3_2_bitis.mp3",
+      "text": "Tatlı rüyalar! Masal bitti.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g3_2_sahne1": {
+      "file": "mola_g3_2_sahne1.mp3",
+      "text": "Gökyüzünde bir yıldız parladı. Yıldıza dokun.",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g3_2_sahne1_ok": {
+      "file": "mola_g3_2_sahne1_ok.mp3",
+      "text": "Yıldız sana göz kırptı!",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g3_2_sahne2": {
+      "file": "mola_g3_2_sahne2.mp3",
+      "text": "Dede bahçede dut topluyordu. Dutu bul.",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g3_2_sahne2_ok": {
+      "file": "mola_g3_2_sahne2_ok.mp3",
+      "text": "Tatlı mı tatlı dutlar!",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g3_2_sahne3": {
+      "file": "mola_g3_2_sahne3.mp3",
+      "text": "Deniz kenarında bir kaz yüzüyordu. Kaza dokun.",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g3_2_sahne3_ok": {
+      "file": "mola_g3_2_sahne3_ok.mp3",
+      "text": "Kaz mutlu mutlu yüzdü!",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g4_1_giris": {
+      "file": "mola_g4_1_giris.mp3",
+      "text": "Kartları çevir. Resmi ve ilk sesinin harfini eşleştir.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g4_1_bitis": {
+      "file": "mola_g4_1_bitis.mp3",
+      "text": "Harika eşleştirdin!",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g4_2_giris": {
+      "file": "mola_g4_2_giris.mp3",
+      "text": "Yağmur başladı! Söylediğim harfin damlasını yakala.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g4_2_bitis": {
+      "file": "mola_g4_2_bitis.mp3",
+      "text": "Hiç damla kaçırmadın!",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g5_1_giris": {
+      "file": "mola_g5_1_giris.mp3",
+      "text": "Fenerler sırayla yanacak. Sen de aynı sırayla dokun.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g5_1_bitis": {
+      "file": "mola_g5_1_bitis.mp3",
+      "text": "Ritmi yakaladın!",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g5_final_giris": {
+      "file": "mola_g5_final_giris.mp3",
+      "text": "Büyük final! Bütün dostlarımız seni bekliyor.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g5_final_bitis": {
+      "file": "mola_g5_final_bitis.mp3",
+      "text": "Yaşasın, bütün sesleri öğrendin! Sen bir okuma kahramanısın.",
+      "recorded": true,
+      "category": "mola"
+    },
+    "mola_g5_final_sahne1": {
+      "file": "mola_g5_final_sahne1.mp3",
+      "text": "Yüksek bir dağın tepesinde Küçük Gölge el salladı. Dağa dokun.",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g5_final_sahne1_ok": {
+      "file": "mola_g5_final_sahne1_ok.mp3",
+      "text": "Dağın tepesi ne güzel!",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g5_final_sahne2": {
+      "file": "mola_g5_final_sahne2.mp3",
+      "text": "Akşam olunca fener yandı. Fenere dokun.",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g5_final_sahne2_ok": {
+      "file": "mola_g5_final_sahne2_ok.mp3",
+      "text": "Fener her yeri aydınlattı!",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g5_final_sahne3": {
+      "file": "mola_g5_final_sahne3.mp3",
+      "text": "Kutlama için masaya jöle geldi. Jöleye dokun.",
+      "recorded": true,
+      "category": "mola-masal"
+    },
+    "mola_g5_final_sahne3_ok": {
+      "file": "mola_g5_final_sahne3_ok.mp3",
+      "text": "Zıp zıp jöle! Afiyet olsun!",
+      "recorded": true,
+      "category": "mola-masal"
+    }
+  }
+}
